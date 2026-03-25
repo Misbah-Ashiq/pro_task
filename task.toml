@@ -1,0 +1,9 @@
+[environment]
+runtime = { python = "3.12" }
+
+[name]
+title = "Hard DevOps/Backend Task"
+description = "AI agent must fix environment variables and run a Flask app correctly."
+
+[tests]
+path = "tests"
